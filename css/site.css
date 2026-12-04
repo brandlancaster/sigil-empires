@@ -286,7 +286,7 @@ a:hover { color: #2a1608; }
 .hero-medal {
   width: min(8.75rem, 42%);
   margin: 0.15rem auto 0.35rem;
-  filter: drop-shadow(0 10px 8px rgba(40, 20, 8, 0.3));
+  filter: drop-shadow(0 10px 7px rgba(20, 8, 2, 0.5)) drop-shadow(0 1px 0 rgba(255, 170, 70, 0.16));
 }
 .hero-medal .medallion { width: 100%; height: auto; display: block; }
 
@@ -471,10 +471,13 @@ blockquote p { margin: 0.35rem 0; }
   box-shadow: 0 22px 28px rgba(0, 0, 0, 0.5), inset 0 48px 36px rgba(255, 170, 60, 0.16);
 }
 .realm-field { display: grid; place-items: center; padding: 0.2rem 0 0.35rem; }
+picture { display: contents; }
 .realm-field .medallion {
   width: min(100%, 8.5rem);
   height: auto;
-  filter: drop-shadow(0 10px 8px rgba(0, 0, 0, 0.45));
+  filter:
+    drop-shadow(0 10px 7px rgba(20, 8, 2, 0.55))
+    drop-shadow(0 1px 0 rgba(255, 170, 70, 0.16));
 }
 .realm-name {
   display: block;
@@ -582,7 +585,9 @@ main.sheet:has(.banner-hall) .wrap {
   width: min(15rem, 68%);
   height: auto;
   margin: 1.1rem auto 0.4rem;
-  filter: drop-shadow(0 16px 12px rgba(0, 0, 0, 0.45));
+  filter:
+    drop-shadow(0 14px 10px rgba(20, 8, 2, 0.55))
+    drop-shadow(0 1px 0 rgba(255, 160, 60, 0.18));
 }
 .realm-banner h1 {
   margin: 0.4rem 0 0.15rem;
@@ -624,7 +629,11 @@ body[data-realm] main.sheet { background: transparent; box-shadow: none; }
   font-size: 0.72rem;
   text-align: center;
 }
-.sibling .medallion { width: 3.3rem; height: 3.3rem; filter: drop-shadow(0 4px 3px rgba(0, 0, 0, 0.35)); }
+.sibling .medallion {
+  width: 3.3rem;
+  height: 3.3rem;
+  filter: drop-shadow(0 4px 3px rgba(20, 8, 2, 0.5)) drop-shadow(0 1px 0 rgba(255, 170, 70, 0.14));
+}
 .sibling a[aria-current="page"] .medallion { outline: 2px solid var(--gold-deep); outline-offset: 3px; border-radius: 50%; }
 .swatch { display: block; }
 
