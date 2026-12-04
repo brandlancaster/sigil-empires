@@ -1,4 +1,4 @@
-# Sigil Empires: The Shattered Reach
+# The Sigil Empire
 
 Public v1 website. Static HTML, CSS, and a small script for the mobile menu. There is no framework and no build step.
 
