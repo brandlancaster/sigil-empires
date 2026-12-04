@@ -37,7 +37,7 @@ Then open `http://127.0.0.1:8080/`.
 
 ## Materials
 
-Stone, oak, parchment, and metal textures in `assets/textures/` are generated for this site. Kingdom coins live in `assets/medallions/`. They share one worn-gold finish and an upper-left light. `assets/medallions/seal.svg` is a proposed site seal (seven charges around a plain boss), not a charge from the design document.
+`assets/scenes/` holds the commissioned hall, town, oak, parchment, and stone photographs as WebP. Kingdom coins live in `assets/medallions/`. `assets/medallions/seal.svg` is a proposed site seal (seven charges around a plain boss), not a charge from the design document.
 
 ## Content and placeholders
 
