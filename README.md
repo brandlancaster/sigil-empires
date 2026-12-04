@@ -37,7 +37,7 @@ Then open `http://127.0.0.1:8080/`.
 
 ## Materials
 
-`assets/scenes/` holds the commissioned hall, town, oak, parchment, and stone photographs as WebP. Kingdom coins live in `assets/medallions/`. `assets/medallions/seal.svg` is a proposed site seal (seven charges around a plain boss), not a charge from the design document.
+`assets/scenes/` holds the commissioned town, oak, parchment, and stone photographs as WebP. Every page, including home, uses the dusk town behind a centered parchment column. Kingdom coins live in `assets/medallions/`. `assets/medallions/seal.svg` is a proposed site seal (seven charges around a plain boss), not a charge from the design document.
 
 ## Content and placeholders
 
