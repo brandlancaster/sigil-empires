@@ -18,7 +18,8 @@
 }
 
 .realm-argos { --realm: #0c4e56; --realm-deep: #062e34; }
-.realm-gladia { --realm: #3e1868; --realm-deep: #260e40; }
+.realm-gladia { --realm: #6a1830; --realm-deep: #3c0c1c; }
+.realm-empire { --empire: #4a2078; --empire-deep: #2a1048; }
 .realm-jahara { --realm: #0c5138; --realm-deep: #072e20; }
 .realm-stormgard { --realm: #163e6e; --realm-deep: #0c2848; }
 .realm-ferrum { --realm: #161412; --realm-deep: #070605; }
@@ -292,7 +293,12 @@ a:hover { color: #2a1608; }
 .hero-medal {
   width: min(8.75rem, 42%);
   margin: 0.15rem auto 0.35rem;
-  filter: drop-shadow(0 10px 7px rgba(20, 8, 2, 0.5)) drop-shadow(0 1px 0 rgba(255, 170, 70, 0.16));
+}
+.page-home .hero-medal .medallion {
+  filter:
+    drop-shadow(0 0 14px rgba(110, 48, 170, 0.7))
+    drop-shadow(0 10px 7px rgba(20, 8, 2, 0.5))
+    drop-shadow(0 1px 0 rgba(255, 170, 70, 0.16));
 }
 .hero-medal .medallion { width: 100%; height: auto; display: block; }
 
