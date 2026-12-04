@@ -3,10 +3,12 @@
 :root {
   --ink: #241c15;
   --cream: #f6f0e4;
-  --gold: #f0d48a;
-  --gold-hi: #fff1c4;
-  --gold-metal: #e4c36a;
-  --gold-deep: #5c3c18;
+  --gold: #e4cda0;
+  --gold-hi: #f0e2c4;
+  --gold-metal: #a88448;
+  --gold-deep: #4a3218;
+  --patina: #2c382c;
+  --patina-deep: #1c2820;
   --glass: rgba(10, 8, 6, 0.72);
   --display: "Cinzel", "Palatino Linotype", Palatino, "Times New Roman", serif;
   --blackletter: "UnifrakturMaguntia", "Cinzel", Palatino, serif;
@@ -57,7 +59,7 @@ img, svg { max-width: 100%; }
 }
 .skip:focus { transform: none; }
 
-::selection { background: #e4c36a; color: var(--ink); }
+::selection { background: #c4a36a; color: var(--ink); }
 
 h1, h2, h3, .price, .realm-name, .brand-title, .button, .flag {
   font-family: var(--display);
@@ -160,8 +162,12 @@ a:hover { color: #2a1608; }
   background:
     linear-gradient(145deg, rgba(255, 236, 190, 0.35), rgba(0, 0, 0, 0.35)),
     #4a3420;
-  border: 1px solid #c6a05a;
-  box-shadow: inset 0 1px 0 rgba(255, 244, 210, 0.45), 0 2px 0 #1a100a;
+  border: 1px solid #6a5030;
+  box-shadow:
+    inset 0 1px 0 #e7d3a8,
+    inset 0 -2px 0 #241810,
+    inset 0 0 0 1px var(--patina),
+    0 2px 0 #1a100a;
 }
 
 #site-nav ul, .footer-nav ul, .onpage ul, .sibling ul, .realm-grid, .vision, .ranks {
@@ -318,10 +324,12 @@ h2 {
 h2::after {
   content: "";
   display: block;
-  width: 4.5rem;
-  height: 3px;
-  margin-top: 0.4rem;
-  background: linear-gradient(90deg, var(--gold-hi), var(--gold-deep) 70%, transparent);
+  width: 4.75rem;
+  height: 4px;
+  margin-top: 0.45rem;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #f0e2c4 0%, #a88448 22%, #4a3218 48%, var(--patina) 62%, #7a5c34 100%);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
 }
 h3 { font-size: 1.15rem; margin: 1.2rem 0 0.3rem; }
 
@@ -376,8 +384,11 @@ blockquote p { margin: 0.35rem 0; }
   margin: 0;
   padding: 1.15rem 1.2rem 1.3rem;
   background: rgba(12, 9, 7, 0.74);
-  border: 1px solid rgba(228, 195, 106, 0.35);
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+  border: 1px solid #6a5030;
+  box-shadow:
+    inset 0 1px 0 #c4a36a,
+    inset 0 0 0 1px var(--patina),
+    0 16px 36px rgba(0, 0, 0, 0.4);
   backdrop-filter: blur(6px);
   color: var(--cream);
 }
@@ -412,9 +423,15 @@ blockquote p { margin: 0.35rem 0; }
   letter-spacing: 0.06em;
   text-decoration: none;
   color: var(--gold-hi);
-  background: linear-gradient(145deg, rgba(255, 236, 190, 0.4), rgba(0, 0, 0, 0.25)), #5a3e1e;
-  border: 1px solid #c6a05a;
-  box-shadow: inset 0 1px 0 rgba(255, 244, 210, 0.5), 0 2px 0 #1a100a, 0 10px 16px rgba(0, 0, 0, 0.28);
+  background:
+    linear-gradient(155deg, rgba(240, 226, 196, 0.55) 0%, rgba(168, 132, 72, 0.15) 32%, rgba(44, 56, 44, 0.55) 68%, rgba(20, 12, 8, 0.65) 100%),
+    #5a4030;
+  border: 1px solid #6a5030;
+  box-shadow:
+    inset 0 1px 0 #f0e2c4,
+    inset 0 -2px 0 #241810,
+    0 2px 0 #1a100a,
+    0 10px 16px rgba(0, 0, 0, 0.28);
 }
 .button:hover, .button:visited:hover { color: #fff; background-color: #6e4c28; }
 .button:visited { color: var(--gold-hi); }
@@ -460,10 +477,15 @@ blockquote p { margin: 0.35rem 0; }
   content: "";
   display: block;
   width: 112%;
-  height: 9px;
+  height: 10px;
   margin: 0 0 0.7rem;
-  background: linear-gradient(180deg, #efe8dc, #6a6660 42%, #161412 72%, #9a958c);
-  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.45);
+  border-radius: 5px;
+  background: linear-gradient(180deg, #f0e2c4 0%, #a88448 20%, #4a3218 46%, var(--patina) 60%, #7a5c34 82%, #d7c094 100%);
+  box-shadow:
+    0 3px 0 #1a100a,
+    inset 0 1px 0 rgba(255, 236, 210, 0.45),
+    -6px 1px 0 1px #3a2816,
+    6px 1px 0 1px #3a2816;
 }
 .realm-card a:hover {
   filter: brightness(1.14);
@@ -540,7 +562,13 @@ main.sheet:has(.banner-hall) .wrap {
     linear-gradient(rgba(255, 248, 236, 0.5), rgba(255, 244, 224, 0.34)),
     url("../assets/scenes/parchment.webp") center / cover;
   color: var(--ink);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(80, 40, 10, 0.12);
+  box-shadow:
+    inset 0 0 0 1px rgba(74, 50, 24, 0.45),
+    0 0 0 1px #241810,
+    0 0 0 5px #7a5c34,
+    0 0 0 6px #2a1c12,
+    0 30px 70px rgba(0, 0, 0, 0.55),
+    inset 0 0 40px rgba(80, 40, 10, 0.12);
 }
 .page-town main.sheet:has(.banner-hall) {
   background: transparent;
@@ -549,6 +577,21 @@ main.sheet:has(.banner-hall) .wrap {
 }
 .page-town main.sheet a { color: #6a4010; }
 .page-town .wrap { padding: 2rem 1.2rem 2.6rem; }
+.page-town main.sheet,
+main.sheet:has(.banner-hall) .wrap { position: relative; }
+.page-town main.sheet:not(:has(.banner-hall))::after,
+main.sheet:has(.banner-hall) .wrap::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(circle at 12px 12px, #1c140e 0 3px, #c4a36a 3.2px 5px, #243028 5px 6.4px, transparent 7px),
+    radial-gradient(circle at calc(100% - 12px) 12px, #1c140e 0 3px, #c4a36a 3.2px 5px, #243028 5px 6.4px, transparent 7px),
+    radial-gradient(circle at 12px calc(100% - 12px), #1c140e 0 3px, #c4a36a 3.2px 5px, #243028 5px 6.4px, transparent 7px),
+    radial-gradient(circle at calc(100% - 12px) calc(100% - 12px), #1c140e 0 3px, #c4a36a 3.2px 5px, #243028 5px 6.4px, transparent 7px);
+}
 .page-title {
   font-size: clamp(2.3rem, 6vw, 3.5rem);
   line-height: 1.05;
@@ -578,8 +621,12 @@ main.sheet:has(.banner-hall) .wrap {
   right: 10%;
   height: 11px;
   border-radius: 6px;
-  background: linear-gradient(180deg, var(--gold-hi), var(--gold-metal) 42%, #3a2814 78%, var(--gold-metal));
-  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.4);
+  background: linear-gradient(180deg, #f0e2c4 0%, #a88448 22%, #4a3218 48%, var(--patina) 64%, #8a6840 100%);
+  box-shadow:
+    0 3px 0 #1a100a,
+    inset 0 1px 0 rgba(255, 236, 210, 0.4),
+    -8px 1px 0 2px #3a2816,
+    8px 1px 0 2px #3a2816;
 }
 .realm-banner .medallion {
   width: min(15rem, 68%);
