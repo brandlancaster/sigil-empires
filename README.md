@@ -23,7 +23,7 @@ Public v1 website. Static HTML, CSS, and a small script for the mobile menu. The
 - `kingdoms/leon.html`
 - `404.html` — Unknown addresses
 
-Shared files: `css/site.css`, `js/nav.js`, `assets/textures/`, `assets/medallions/`, `favicon.svg`.
+Shared files: `css/site.css`, `js/nav.js`, `assets/scenes/`, `assets/medallions/`, `assets/emblem/`, `favicon.ico`.
 
 ## Preview locally
 
@@ -37,7 +37,7 @@ Then open `http://127.0.0.1:8080/`.
 
 ## Materials
 
-`assets/scenes/` holds the commissioned town, oak, parchment, and stone photographs as WebP. Every page, including home, uses the dusk town behind a centered parchment column. Kingdom coins are the cast-bronze photographs in `assets/medallions/` (`-256` and `-512` WebP, with PNG fallbacks). The earlier drawings are in `assets/medallions/legacy/`. `assets/medallions/seal.svg` is a proposed site seal in the same bronze, not a charge from the design document.
+`assets/scenes/` holds the commissioned town, oak, parchment, and stone photographs as WebP. Every page, including home, uses the dusk town behind a centered parchment column. Kingdom coins are the cast-bronze photographs in `assets/medallions/` (`-256` and `-512` WebP, with PNG fallbacks). The earlier drawings are in `assets/medallions/legacy/`. The site mark is the approved bronze double-headed eagle in `assets/emblem/`.
 
 ## Content and placeholders
 
