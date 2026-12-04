@@ -23,7 +23,7 @@ Public v1 website. Static HTML, CSS, and a small script for the mobile menu. The
 - `kingdoms/leon.html`
 - `404.html` — Unknown addresses
 
-Shared files: `css/site.css`, `js/nav.js`, `assets/sigils.svg`, `assets/grain.svg`, `favicon.svg`.
+Shared files: `css/site.css`, `js/nav.js`, `assets/textures/`, `assets/medallions/`, `favicon.svg`.
 
 ## Preview locally
 
@@ -34,6 +34,10 @@ python3 -m http.server 8080
 ```
 
 Then open `http://127.0.0.1:8080/`.
+
+## Materials
+
+Stone, oak, parchment, and metal textures in `assets/textures/` are generated for this site. Kingdom coins live in `assets/medallions/`. They share one worn-gold finish and an upper-left light. `assets/medallions/seal.svg` is a proposed site seal (seven charges around a plain boss), not a charge from the design document.
 
 ## Content and placeholders
 

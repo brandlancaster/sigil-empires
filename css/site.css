@@ -8,8 +8,12 @@
   --ink: #241c15;
   --ink-soft: #4a3f34;
   --gold: #f0d48a;
-  --gold-deep: #5c430e;
+  --gold-hi: #fff1c4;
+  --gold-metal: #e4c36a;
+  --gold-mid: #a67c38;
+  --gold-deep: #5c3c18;
   --gold-line: #6e5010;
+  --bronze-dark: #3a2814;
   --stone: #2c261f;
   --stone-mid: #3a3128;
   --wood: #3a281c;
@@ -48,8 +52,8 @@ body {
   background-color: #3c352e;
   background-image:
     radial-gradient(ellipse at 50% -10%, rgba(120, 104, 84, 0.45), transparent 52%),
-    url("../assets/grain.svg");
-  background-size: auto, 180px 180px;
+    url("../assets/textures/stone.webp");
+  background-size: auto, 512px 384px;
 }
 
 :focus-visible {
@@ -210,9 +214,8 @@ img, svg { max-width: 100%; }
   width: min(var(--sheet), calc(100% - 1.25rem));
   margin: 1.25rem auto 2.25rem;
   background-color: var(--parchment);
-  background-image: url("../assets/grain.svg");
-  background-size: 240px 240px;
-  background-blend-mode: multiply;
+  background-image: url("../assets/textures/parchment.webp");
+  background-size: 520px;
   border: 1px solid #c9b48a;
   box-shadow: 0 18px 44px rgba(20, 12, 6, 0.38);
 }
@@ -783,6 +786,288 @@ tbody tr:nth-child(even) td { background: rgba(110, 80, 16, 0.06); }
     animation: none !important;
   }
   .realm-card a:hover { transform: none; }
+}
+
+/* One material kit: upper-left light, worn gold, same grime family as the coins. */
+
+body {
+  background-color: #8d8272;
+  background-image:
+    linear-gradient(180deg, rgba(70, 48, 28, 0.12), rgba(40, 26, 14, 0.22)),
+    url("../assets/textures/stone.webp");
+  background-size: auto, 512px 384px;
+}
+
+.site-header {
+  background-color: #2a2622;
+  background-image:
+    linear-gradient(180deg, rgba(255, 236, 200, 0.05), rgba(12, 8, 6, 0.5)),
+    url("../assets/textures/stone-dark.webp");
+  background-size: auto, 420px 315px;
+  border-top: 0;
+  border-bottom: 0;
+  box-shadow:
+    inset 0 3px 0 #c6a05a,
+    0 10px 18px rgba(20, 12, 6, 0.35);
+}
+
+.site-header::after {
+  content: "";
+  display: block;
+  height: 12px;
+  background:
+    linear-gradient(180deg, rgba(255, 220, 170, 0.18), rgba(0, 0, 0, 0.28)),
+    url("../assets/textures/oak.webp");
+  background-size: auto, 512px 128px;
+}
+
+.nav-toggle,
+.button {
+  background-color: #6a4e28;
+  background-image:
+    linear-gradient(135deg, rgba(255, 244, 214, 0.62), rgba(166, 124, 56, 0.15) 36%, rgba(0, 0, 0, 0.38)),
+    url("../assets/textures/bronze.webp");
+  background-size: auto, 96px;
+  color: var(--gold-hi);
+  border: 1px solid var(--bronze-dark);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 246, 220, 0.75),
+    inset 0 -2px 0 rgba(42, 24, 12, 0.65),
+    0 2px 0 #24160c;
+  text-shadow: 0 1px 0 rgba(42, 24, 12, 0.5);
+}
+
+.nav-toggle:hover,
+.button:hover,
+.button:visited:hover {
+  background-color: #7a5c32;
+  color: #fff;
+}
+
+.plaque .button {
+  background-color: transparent;
+  background-image:
+    linear-gradient(135deg, rgba(255, 244, 214, 0.2), rgba(0, 0, 0, 0.2)),
+    url("../assets/textures/bronze.webp");
+  color: var(--gold-hi);
+}
+
+.sheet {
+  position: relative;
+  background-color: #f3e6cf;
+  background-image:
+    radial-gradient(ellipse at 50% 20%, rgba(255, 248, 235, 0.45), rgba(140, 80, 30, 0.16) 80%),
+    url("../assets/textures/parchment.webp");
+  background-size: auto, 520px;
+  border: 0;
+  box-shadow:
+    inset 0 0 80px rgba(120, 64, 20, 0.2),
+    inset 0 0 0 1px rgba(110, 70, 24, 0.35),
+    0 0 0 8px #6a5e52,
+    0 0 0 10px #3a332c,
+    0 26px 44px rgba(20, 12, 6, 0.48);
+}
+
+.sheet::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background:
+    linear-gradient(90deg, #241e1a, #9a9286 46%, #1a1614) left 58% / 12px 46px no-repeat,
+    linear-gradient(90deg, #241e1a, #9a9286 46%, #1a1614) left 84% / 12px 46px no-repeat,
+    radial-gradient(circle at 18px 18px, #1a1614 0 3.5px, #b7aea0 4px 5.5px, transparent 6.5px),
+    radial-gradient(circle at calc(100% - 18px) 18px, #1a1614 0 3.5px, #b7aea0 4px 5.5px, transparent 6.5px),
+    radial-gradient(circle at 18px calc(100% - 18px), #1a1614 0 3.5px, #b7aea0 4px 5.5px, transparent 6.5px),
+    radial-gradient(circle at calc(100% - 18px) calc(100% - 18px), #1a1614 0 3.5px, #b7aea0 4px 5.5px, transparent 6.5px);
+}
+
+.hero {
+  position: relative;
+  margin: 0;
+  padding: 2.3rem 1.35rem 2.4rem;
+  gap: 1.25rem;
+  background-color: #2a2622;
+  background-image:
+    linear-gradient(155deg, rgba(255, 236, 200, 0.08), rgba(0, 0, 0, 0.46)),
+    url("../assets/textures/stone-dark.webp");
+  background-size: auto, 420px 315px;
+  color: #f6f0e4;
+  box-shadow: inset 0 -14px 0 #3d2918, inset 0 0 50px rgba(0, 0, 0, 0.28);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 14px;
+  background:
+    linear-gradient(180deg, rgba(255, 220, 170, 0.2), rgba(0, 0, 0, 0.25)),
+    url("../assets/textures/oak.webp");
+  background-size: auto, 512px 80px;
+  box-shadow: 0 3px 0 #1a100a;
+}
+
+.hero .wordmark-script {
+  color: #f6e7b8;
+  text-shadow: 0 2px 0 rgba(40, 22, 8, 0.55);
+}
+
+.hero .wordmark-emp,
+.hero .lede { color: #f6f0e4; }
+
+.hero .kicker,
+.hero .hero-sub { color: var(--gold); }
+
+.hero-medal {
+  width: min(100%, 17rem);
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 14px 10px rgba(0, 0, 0, 0.35));
+}
+
+.hero-medal .medallion { width: 100%; height: auto; }
+
+h2::after {
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold-hi), var(--gold-mid) 42%, var(--gold-deep) 72%, transparent);
+  box-shadow: 0 1px 0 rgba(255, 248, 230, 0.45);
+}
+
+.vision li,
+.panel,
+.soon,
+.deferred,
+.ranks li {
+  background-color: #f6edd8;
+  background-image:
+    radial-gradient(ellipse at 30% 0%, rgba(255, 250, 240, 0.55), transparent 60%),
+    url("../assets/textures/parchment.webp");
+  background-size: auto, 420px;
+  border: 1px solid var(--gold-mid);
+  box-shadow: inset 0 0 18px rgba(120, 64, 20, 0.16);
+}
+
+.vision li { border-top: 3px solid var(--gold-mid); }
+
+.plaque,
+.notice {
+  background-color: #2a2622;
+  background-image:
+    linear-gradient(160deg, rgba(255, 236, 200, 0.06), rgba(0, 0, 0, 0.45)),
+    url("../assets/textures/stone-dark.webp");
+  background-size: auto, 380px;
+  border: 1px solid var(--gold-mid);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 200, 0.16),
+    inset 0 0 24px rgba(0, 0, 0, 0.28);
+}
+
+th {
+  background-color: #2e2924;
+  background-image:
+    linear-gradient(180deg, rgba(255, 236, 200, 0.06), rgba(0, 0, 0, 0.35)),
+    url("../assets/textures/stone-dark.webp");
+}
+
+.realm-field,
+.swatch {
+  background: none;
+  min-height: 0;
+}
+
+.realm-card a {
+  background-color: #f4ead6;
+  background-image: url("../assets/textures/parchment.webp");
+  border: 1px solid var(--gold-mid);
+  box-shadow:
+    inset 0 0 22px rgba(120, 64, 20, 0.14),
+    0 10px 16px rgba(20, 12, 6, 0.18);
+}
+
+.realm-field {
+  display: grid;
+  place-items: center;
+  padding: 1rem 0.6rem 0.15rem;
+}
+
+.realm-field .medallion {
+  width: min(100%, 11rem);
+  height: auto;
+  filter: drop-shadow(0 10px 8px rgba(40, 20, 8, 0.28));
+}
+
+.realm-banner {
+  position: relative;
+  padding-top: 3.4rem;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.045) 0 1px, transparent 1px 5px),
+    linear-gradient(165deg, rgba(255, 255, 255, 0.18), transparent 46%),
+    linear-gradient(180deg, var(--realm), var(--realm-deep));
+}
+
+.realm-banner::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 9%;
+  right: 9%;
+  height: 12px;
+  border-radius: 7px;
+  background: linear-gradient(180deg, var(--gold-hi), var(--gold-metal) 40%, var(--bronze-dark) 78%, var(--gold-metal));
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.realm-banner .medallion {
+  width: min(16rem, 72%);
+  height: auto;
+  margin: 0.4rem auto 0;
+  filter: drop-shadow(0 12px 10px rgba(0, 0, 0, 0.35));
+}
+
+.swatch { width: auto; height: auto; display: block; }
+
+.sibling .medallion {
+  width: 3.4rem;
+  height: 3.4rem;
+  filter: drop-shadow(0 3px 2px rgba(40, 20, 8, 0.35));
+}
+
+.sibling a[aria-current="page"] .medallion {
+  outline: 2px solid var(--gold-line);
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+
+.brand .medallion {
+  width: 2.7rem;
+  height: 2.7rem;
+  flex: none;
+  filter: drop-shadow(0 2px 1px rgba(0, 0, 0, 0.45));
+}
+
+.site-footer {
+  background-color: #3a2414;
+  background-image:
+    linear-gradient(180deg, rgba(255, 220, 170, 0.05), rgba(0, 0, 0, 0.38)),
+    url("../assets/textures/oak.webp");
+  background-size: auto, 512px 256px;
+}
+
+@media (min-width: 720px) {
+  .hero { padding: 2.8rem 2.6rem 2.6rem; }
+}
+
+@media (max-width: 860px) {
+  .hero-medal { width: 11rem; }
+  html.js #site-nav.is-open {
+    background-color: #2a2622;
+    background-image: url("../assets/textures/stone-dark.webp");
+  }
 }
 
 @media print {
